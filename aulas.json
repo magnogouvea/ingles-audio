@@ -1,0 +1,45 @@
+[
+  {
+    "id": "aula-01",
+    "titulo": "Aula 1 – Movie night (Do questions)",
+    "vozes": {
+      "Ana": "en-US-AvaNeural",
+      "Paulo": "en-US-AndrewNeural"
+    },
+    "linhas": [
+      ["Ana", "Do you want to watch something tonight?", "Você quer assistir alguma coisa hoje à noite?"],
+      ["Paulo", "Sure! Do we have a Netflix account?", "Claro! A gente tem uma conta na Netflix?"],
+      ["Ana", "Yes, we do. Do you like book adaptations?", "Sim, temos. Você gosta de adaptações de livros?"],
+      ["Paulo", "Not really. I prefer comedies.", "Não muito. Eu prefiro comédias."],
+      ["Ana", "What about Friends?", "Que tal Friends?"],
+      ["Paulo", "Friends? Do you think Friends is cringey?", "Friends? Você acha que Friends é cafona?"],
+      ["Ana", "No, I don't! I love it. Do you remember Chandler?", "Não! Eu amo. Você lembra do Chandler?"],
+      ["Paulo", "Of course I remember him. He's very funny.", "Claro que lembro dele. Ele é muito engraçado."],
+      ["Ana", "Do you use English subtitles when you watch it?", "Você usa legendas em inglês quando assiste?"],
+      ["Paulo", "Yes, I do. They help me learn new words.", "Sim, uso. Elas me ajudam a aprender palavras novas."],
+      ["Ana", "My sister and her husband watch it too.", "Minha irmã e o marido dela assistem também."],
+      ["Paulo", "Really? Do they prefer movies or TV series?", "Sério? Eles preferem filmes ou séries?"],
+      ["Ana", "TV series. And they play video games every weekend.", "Séries. E eles jogam videogame todo fim de semana."],
+      ["Paulo", "Do they do yoga too?", "Eles fazem yoga também?"],
+      ["Ana", "No, they don't. They just sit on the sofa!", "Não, não fazem. Eles só ficam sentados no sofá!"],
+      ["Paulo", "Look at this photo. Do you recognize any of these men?", "Olha essa foto. Você reconhece algum desses homens?"],
+      ["Ana", "Yes! That's Joey, and that's Ross.", "Sim! Esse é o Joey, e esse é o Ross."],
+      ["Paulo", "It's late. Do we have time to watch another episode?", "Está tarde. A gente tem tempo pra mais um episódio?"],
+      ["Ana", "Yes, we do. Just one more!", "Sim, temos. Só mais um!"]
+    ],
+    "vocabulario": [
+      ["book adaptation", "adaptação de livro"],
+      ["go to the movies", "ir ao cinema"],
+      ["subtitles", "legendas"],
+      ["cringey", "cafona, vergonhoso"],
+      ["remember", "lembrar"],
+      ["recognize", "reconhecer"],
+      ["do yoga", "praticar yoga"],
+      ["account", "conta"],
+      ["episode", "episódio"],
+      ["play video games", "jogar videogame"],
+      ["prefer", "preferir"],
+      ["TV series", "série de TV"]
+    ]
+  }
+]

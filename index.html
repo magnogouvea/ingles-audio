@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inglês com áudio</title>
+<meta name="theme-color" content="#7a1029">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Inglês">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1c1215;--soft:#6b5a5e;--wine:#7a1029;--wine2:#f8e9ec;--acc:#ffcf33;--line:#ecdfe2;--hl:#7a1029}
+@media (prefers-color-scheme:dark){:root{--bg:#140a0d;--ink:#f3eced;--soft:#b9a8ac;--wine2:#2a1218;--line:#3a232a;--hl:#ff9fb3}}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--wine)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+button,select{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.top{background:var(--wine);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 0 28px}
+.top h1{font-size:clamp(28px,6vw,42px)}
+#aula{width:100%;margin:12px 0 18px;font-size:16px;background:#fff;color:#1c1215;border-color:#fff}
+.tv{background:#0d0709;border:10px solid #2b1a1f;border-radius:18px;width:100%;height:clamp(220px,46vw,420px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:18px;text-align:center;position:relative;overflow:hidden}
+.tv::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,#4a1a26 0%,#0d0709 70%)}
+.tv>*{position:relative}
+.who{color:var(--acc);font:800 14px Archivo,sans-serif;margin-bottom:4px}
+.sub{color:#fff;font-size:clamp(19px,3.6vw,28px);font-weight:600;line-height:1.3;text-shadow:0 2px 6px #000;max-width:30ch}
+.sub b{color:var(--acc)}
+.pt{color:#e7d3d8;font-size:clamp(14px,2.4vw,17px);margin-top:6px;font-style:italic}
+.count{position:absolute;top:10px;right:14px;color:#a88;font-size:13px}
+.bar{height:6px;background:#3a2228;border-radius:3px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+.ctr{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ctr button{background:#fff;color:var(--wine);border-color:#fff;flex:1 1 auto}
+.ctr button.main{background:var(--acc);border-color:var(--acc);color:#1c1215;min-width:130px}
+.opts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px}
+.grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.grp span{opacity:.8}
+.opts button{min-height:40px;padding:0 12px;font-size:14px;background:transparent;color:#fff;border-color:#ffffff55}
+.opts button[aria-pressed=true]{background:#fff;color:var(--wine);border-color:#fff}
+.note{font-size:13px;opacity:.75;margin:10px 0 0;min-height:1em}
+
+.sec{padding:26px 0 0}
+.sec h2{font-size:clamp(22px,4.5vw,30px);margin-bottom:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{background:var(--wine2);border-radius:12px;padding:14px;counter-increment:s}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--wine);color:#fff;font:800 14px Archivo,sans-serif;margin-bottom:6px}
+.steps b{display:block}
+.steps small{color:var(--soft);font-size:14px}
+details.how summary{cursor:pointer;font:800 clamp(22px,4.5vw,30px) Archivo,sans-serif;margin-bottom:12px;list-style:none}
+details.how summary::after{content:" ＋";color:var(--soft);font-size:.7em}
+details.how[open] summary::after{content:" −"}
+
+.list{border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:12px 8px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:8px}
+.ln.on{background:var(--wine2);box-shadow:inset 4px 0 0 var(--wine)}
+.ln .n{font:800 13px Archivo,sans-serif;color:var(--hl);padding-top:3px;width:4.5em}
+.ln .en{font-size:17px}
+.ln .en b{color:var(--hl)}
+.ln .tr{grid-column:2;color:var(--soft);font-size:15px;font-style:italic}
+.hideTxt .ln .en,.hideTxt .sub{filter:blur(7px);user-select:none}
+.hidePt .ln .tr,.hidePt .pt{display:none}
+
+.voc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px}
+.voc button{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 12px;text-align:start;font-weight:400;height:auto}
+.voc b{font-weight:600}
+.voc span{color:var(--soft)}
+footer{padding:24px 0 calc(40px + env(safe-area-inset-bottom));color:var(--soft);font-size:13px}
+</style>
+</head>
+<body class="hidePt">
+
+<header class="top">
+ <div class="wrap">
+  <h1>Inglês com áudio</h1>
+  <select id="aula" aria-label="Escolher aula"><option>Carregando aulas…</option></select>
+  <div class="tv">
+   <span class="count" id="count"></span>
+   <div class="who" id="who">Carregando…</div>
+   <div class="sub" id="sub"></div>
+   <div class="pt" id="pt"></div>
+  </div>
+  <div class="bar"><i id="prog"></i></div>
+  <div class="ctr">
+   <button id="prev">◀ Anterior</button>
+   <button id="play" class="main">▶ Tocar tudo</button>
+   <button id="again">↻ Repetir</button>
+   <button id="next">Próxima ▶</button>
+  </div>
+  <div class="opts">
+   <div class="grp"><span>Velocidade</span><button data-r="0.7">0.7×</button><button data-r="0.85">0.85×</button><button data-r="1" aria-pressed="true">1×</button></div>
+   <div class="grp"><button id="tTxt" aria-pressed="true">Texto</button><button id="tPt" aria-pressed="false">Tradução</button><button id="tShadow" aria-pressed="false">Pausa p/ repetir</button></div>
+  </div>
+  <p class="note" id="note"></p>
+ </div>
+</header>
+
+<section class="sec">
+ <div class="wrap">
+  <details class="how" id="how">
+   <summary>Como estudar</summary>
+   <ol class="steps">
+    <li><b>Ouça sem texto</b><small>Desligue "Texto" e ouça tudo.</small></li>
+    <li><b>Ouça lendo</b><small>Ligue o texto e acompanhe as palavras.</small></li>
+    <li><b>Confira a tradução</b><small>Ligue "Tradução" e veja o que faltou.</small></li>
+    <li><b>Repita em voz alta</b><small>Ligue "Pausa p/ repetir" e imite cada frase.</small></li>
+    <li><b>Ouça sem texto de novo</b><small>Repita o texto em outro dia.</small></li>
+   </ol>
+  </details>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <h2>O texto</h2>
+  <p style="color:var(--soft);margin:-4px 0 12px">Toque numa frase para ouvir só ela.</p>
+  <div class="list" id="list"></div>
+ </div>
+</section>
+
+<section class="sec" id="vocSec">
+ <div class="wrap">
+  <h2>Vocabulário</h2>
+  <p style="color:var(--soft);margin:-4px 0 12px">Toque numa palavra para ouvir.</p>
+  <div class="voc" id="voc"></div>
+ </div>
+</section>
+<footer><div class="wrap">Áudios gerados com vozes neurais. Para adicionar aulas, edite o arquivo aulas.json no GitHub.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hl=s=>esc(s).replace(/\b(Do|Does|do|does|don't|doesn't)\b/g,"<b>$1</b>");
+const A=new Audio();A.preload="auto";
+let AULAS=[],L=[],V=[],i=0,rate=1,playing=false,shadow=false,timer=null,onDone=null;
+const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+
+function show(n){
+ if(!L.length)return;
+ i=Math.max(0,Math.min(L.length-1,n));
+ const l=L[i];
+ $("who").textContent=l.quem||" ";
+ $("sub").innerHTML=hl(l.en);
+ $("pt").textContent=l.pt;
+ $("count").textContent=(i+1)+" / "+L.length;
+ $("prog").style.width=((i+1)/L.length*100)+"%";
+ document.querySelectorAll(".ln").forEach((e,k)=>e.classList.toggle("on",k===i));
+}
+function tocar(src,done){
+ clearTimeout(timer);
+ onDone=done||null;
+ A.pause();
+ A.src=src;
+ A.defaultPlaybackRate=rate;A.playbackRate=rate;
+ A.preservesPitch=true;
+ const p=A.play();
+ if(p&&p.catch)p.catch(e=>{if(e.name!=="AbortError")$("note").textContent="Não consegui tocar o áudio ("+e.name+"). Confira o volume e a internet."});
+}
+A.addEventListener("playing",()=>{A.playbackRate=rate;$("note").textContent=""});
+A.addEventListener("ended",()=>{const d=onDone;onDone=null;if(d)d()});
+A.addEventListener("error",()=>{if(A.src)$("note").textContent="Este áudio ainda não existe. Ele aparece alguns minutos depois de salvar a aula no GitHub."});
+
+function say(n,done){if(!L.length)return;show(n);tocar(L[i].audio,done)}
+function step(){
+ if(!playing)return;
+ const wait=shadow?Math.max(1800,(A.duration||2)*1000/rate+600):400;
+ if(shadow)$("who").textContent="Sua vez: repita!";
+ timer=setTimeout(()=>{
+  if(!playing)return;
+  if(i>=L.length-1){stop();return}
+  say(i+1,step);
+ },wait);
+}
+function stop(){playing=false;clearTimeout(timer);onDone=null;A.pause();$("play").textContent="▶ Tocar tudo";show(i)}
+function manual(n){playing=false;clearTimeout(timer);$("play").textContent="▶ Tocar tudo";say(n)}
+
+function abrir(k){
+ stop();
+ const a=AULAS[k];if(!a)return;
+ L=a.linhas;V=a.vocabulario||[];i=0;
+ store.set("aula",a.id);
+ $("list").innerHTML=L.map((l,j)=>`<div class="ln" data-i="${j}" tabindex="0"><span class="n">${esc(l.quem)}</span><span class="en">${hl(l.en)}</span><span class="tr">${esc(l.pt)}</span></div>`).join("");
+ $("voc").innerHTML=V.map((v,j)=>`<button data-v="${j}"><b>▶ ${esc(v.en)}</b><span>${esc(v.pt)}</span></button>`).join("");
+ $("vocSec").style.display=V.length?"":"none";
+ show(0);
+ $("who").textContent="Aperte ▶ para começar";
+}
+
+$("play").onclick=()=>{
+ if(playing){stop();return}
+ playing=true;$("play").textContent="❚❚ Pausar";
+ say(i>=L.length-1?0:i,step);
+};
+$("again").onclick=()=>manual(i);
+$("prev").onclick=()=>manual(i-1);
+$("next").onclick=()=>manual(i+1);
+$("list").addEventListener("click",e=>{const r=e.target.closest(".ln");if(r)manual(+r.dataset.i)});
+$("list").addEventListener("keydown",e=>{const r=e.target.closest(".ln");if(r&&e.key==="Enter")manual(+r.dataset.i)});
+$("voc").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(b){stop();tocar(V[+b.dataset.v].audio)}});
+$("aula").onchange=e=>abrir(+e.target.value);
+document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{
+ rate=+b.dataset.r;A.playbackRate=rate;store.set("rate",rate);
+ document.querySelectorAll("[data-r]").forEach(x=>x.setAttribute("aria-pressed",x===b));
+});
+const r0=store.get("rate");if(r0){const b=document.querySelector(`[data-r="${r0}"]`);if(b)b.click()}
+function tog(id,key,fn){
+ const b=$(id);
+ const set=on=>{b.setAttribute("aria-pressed",on);fn(on);store.set(key,on?"1":"0")};
+ b.onclick=()=>set(b.getAttribute("aria-pressed")!=="true");
+ const s=store.get(key);if(s!==null)set(s==="1");
+}
+tog("tTxt","txt",on=>document.body.classList.toggle("hideTxt",!on));
+tog("tPt","pt",on=>document.body.classList.toggle("hidePt",!on));
+tog("tShadow","shadow",on=>{shadow=on});
+if(!store.get("visto")){$("how").open=true;store.set("visto","1")}
+
+fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(a=>{
+ AULAS=a||[];
+ if(!AULAS.length){$("who").textContent="Nenhuma aula ainda.";return}
+ let k=AULAS.findIndex(x=>x.id===store.get("aula"));if(k<0)k=AULAS.length-1;
+ $("aula").innerHTML=AULAS.map((x,j)=>`<option value="${j}">${esc(x.titulo)}</option>`).join("");
+ $("aula").value=k;
+ abrir(k);
+}).catch(e=>{$("who").textContent="Erro ao carregar as aulas ("+e.message+")."});
+}
+</script>
+</body>
+</html>
