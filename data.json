@@ -1,0 +1,184 @@
+[
+ {
+  "id": "aula-01",
+  "titulo": "Aula 1 – Movie night (Do questions)",
+  "linhas": [
+   {
+    "quem": "Ana",
+    "en": "Do you want to watch something tonight?",
+    "pt": "Você quer assistir alguma coisa hoje à noite?",
+    "audio": "audio/2af4ce9ec3437579.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Sure! Do we have a Netflix account?",
+    "pt": "Claro! A gente tem uma conta na Netflix?",
+    "audio": "audio/047a07f6ec124a72.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Yes, we do. Do you like book adaptations?",
+    "pt": "Sim, temos. Você gosta de adaptações de livros?",
+    "audio": "audio/ad6f42a3e929064d.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Not really. I prefer comedies.",
+    "pt": "Não muito. Eu prefiro comédias.",
+    "audio": "audio/ddda980a6190f625.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "What about Friends?",
+    "pt": "Que tal Friends?",
+    "audio": "audio/5f86558dcb570fb4.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Friends? Do you think Friends is cringey?",
+    "pt": "Friends? Você acha que Friends é cafona?",
+    "audio": "audio/8ef557737e2704cb.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "No, I don't! I love it. Do you remember Chandler?",
+    "pt": "Não! Eu amo. Você lembra do Chandler?",
+    "audio": "audio/991ddbfc8ce6fcc1.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Of course I remember him. He's very funny.",
+    "pt": "Claro que lembro dele. Ele é muito engraçado.",
+    "audio": "audio/f9b850f805869faa.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Do you use English subtitles when you watch it?",
+    "pt": "Você usa legendas em inglês quando assiste?",
+    "audio": "audio/dcd47366052527c6.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Yes, I do. They help me learn new words.",
+    "pt": "Sim, uso. Elas me ajudam a aprender palavras novas.",
+    "audio": "audio/d92c5ac7c7d52a0d.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "My sister and her husband watch it too.",
+    "pt": "Minha irmã e o marido dela assistem também.",
+    "audio": "audio/c05d0b5c0b35b56e.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Really? Do they prefer movies or TV series?",
+    "pt": "Sério? Eles preferem filmes ou séries?",
+    "audio": "audio/2f2b03325b1fe0a5.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "TV series. And they play video games every weekend.",
+    "pt": "Séries. E eles jogam videogame todo fim de semana.",
+    "audio": "audio/f541e2a9be3ab5c5.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Do they do yoga too?",
+    "pt": "Eles fazem yoga também?",
+    "audio": "audio/ec178ea9b505943e.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "No, they don't. They just sit on the sofa!",
+    "pt": "Não, não fazem. Eles só ficam sentados no sofá!",
+    "audio": "audio/3bb55cb5078fb997.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Look at this photo. Do you recognize any of these men?",
+    "pt": "Olha essa foto. Você reconhece algum desses homens?",
+    "audio": "audio/3a795774badeace6.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Yes! That's Joey, and that's Ross.",
+    "pt": "Sim! Esse é o Joey, e esse é o Ross.",
+    "audio": "audio/687fefe5dc0ed9ef.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "It's late. Do we have time to watch another episode?",
+    "pt": "Está tarde. A gente tem tempo pra mais um episódio?",
+    "audio": "audio/742064f091da1e89.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Yes, we do. Just one more!",
+    "pt": "Sim, temos. Só mais um!",
+    "audio": "audio/e160e9e85d399d8a.mp3"
+   }
+  ],
+  "vocabulario": [
+   {
+    "en": "book adaptation",
+    "pt": "adaptação de livro",
+    "audio": "audio/32a8052f9f601871.mp3"
+   },
+   {
+    "en": "go to the movies",
+    "pt": "ir ao cinema",
+    "audio": "audio/50bfed8b543659e6.mp3"
+   },
+   {
+    "en": "subtitles",
+    "pt": "legendas",
+    "audio": "audio/85d41bec9665ed20.mp3"
+   },
+   {
+    "en": "cringey",
+    "pt": "cafona, vergonhoso",
+    "audio": "audio/93bc900f2cdb43eb.mp3"
+   },
+   {
+    "en": "remember",
+    "pt": "lembrar",
+    "audio": "audio/51ee6acd9d1931bb.mp3"
+   },
+   {
+    "en": "recognize",
+    "pt": "reconhecer",
+    "audio": "audio/13b2d9bef0de6e06.mp3"
+   },
+   {
+    "en": "do yoga",
+    "pt": "praticar yoga",
+    "audio": "audio/799cec4498b36057.mp3"
+   },
+   {
+    "en": "account",
+    "pt": "conta",
+    "audio": "audio/8e50069957d53634.mp3"
+   },
+   {
+    "en": "episode",
+    "pt": "episódio",
+    "audio": "audio/39486b1ce404560f.mp3"
+   },
+   {
+    "en": "play video games",
+    "pt": "jogar videogame",
+    "audio": "audio/64fd3a7347bbdec7.mp3"
+   },
+   {
+    "en": "prefer",
+    "pt": "preferir",
+    "audio": "audio/44bd77bf0b16d178.mp3"
+   },
+   {
+    "en": "TV series",
+    "pt": "série de TV",
+    "audio": "audio/3e6c4d93f90bfd93.mp3"
+   }
+  ]
+ }
+]
