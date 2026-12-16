@@ -246,23 +246,49 @@
     "en": "It's Julia! She says: you guys're the best!",
     "pt": "É a Julia! Ela diz: vocês são os melhores!",
     "audio": "audio/7c0faea5db0dc5a6.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Great! When're we leaving for the party?",
+    "pt": "Ótimo! Quando a gente vai pra festa?",
+    "audio": "audio/e2e9632c8393f4bf.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Right now! But where's the car key?",
+    "pt": "Agora mesmo! Mas cadê a chave do carro?",
+    "audio": "audio/0971beff6a0d129c.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "It's here. Mike, you're driving. You're smarter than I am!",
+    "pt": "Está aqui. Mike, você dirige. Você é mais esperto do que eu!",
+    "audio": "audio/4b0fafc225eff3dc.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Hmm... I'm sure we're lost.",
+    "pt": "Hmm... Tenho certeza que estamos perdidos.",
+    "audio": "audio/4453ca433825c395.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "No, we aren't! Look, there's Julia! She's waving at us.",
+    "pt": "Não estamos! Olha, ali está a Julia! Ela está acenando pra gente.",
+    "audio": "audio/3ebdcf4a76c79dba.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Julia, y'all're the best! Now, where's the restroom?",
+    "pt": "Julia, vocês são os melhores! Agora, onde é o banheiro?",
+    "audio": "audio/b31c5249daa0ad49.mp3"
    }
   ],
   "vocabulario": [
    {
-    "en": "When're we leaving?",
-    "pt": "Quando nós vamos embora?",
-    "audio": "audio/6c04655cf0dd8318.mp3"
-   },
-   {
     "en": "Why're they so quiet?",
     "pt": "Por que elas/eles estão tão quietos?",
     "audio": "audio/ccf6496fbbf97d2f.mp3"
-   },
-   {
-    "en": "Where's the restroom?",
-    "pt": "Onde é o banheiro?",
-    "audio": "audio/8d1f713e4dc2983f.mp3"
    },
    {
     "en": "When's your birthday?",
@@ -273,21 +299,6 @@
     "en": "They're glad you're here.",
     "pt": "Elas/eles estão felizes que você está aqui.",
     "audio": "audio/8b46d85d364f4a5a.mp3"
-   },
-   {
-    "en": "I'm sure we're lost.",
-    "pt": "Eu tenho certeza que estamos perdidos.",
-    "audio": "audio/deb6b3376110508a.mp3"
-   },
-   {
-    "en": "You're smarter than I am.",
-    "pt": "Você é mais esperto do que eu.",
-    "audio": "audio/4d4f867110b07483.mp3"
-   },
-   {
-    "en": "Y'all're the best!",
-    "pt": "Vocês são os melhores!",
-    "audio": "audio/faaacd86d119aeba.mp3"
    }
   ]
  }
