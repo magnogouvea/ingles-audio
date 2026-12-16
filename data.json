@@ -189,106 +189,146 @@
   "linhas": [
    {
     "quem": "Ana",
+    "en": "Paulo, where's the car key? We're late!",
+    "pt": "Paulo, cadê a chave do carro? A gente está atrasado!",
+    "audio": "audio/ca4e9bf8475f4f95.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "It's on the table. Relax, the party's at eight.",
+    "pt": "Está na mesa. Relaxa, a festa é às oito.",
+    "audio": "audio/abd56652da899341.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "It's already seven thirty! And Julia's house is far.",
+    "pt": "Já são sete e meia! E a casa da Julia é longe.",
+    "audio": "audio/5aa91854c4bf2e3c.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Okay, okay. I'm ready. Let's go.",
+    "pt": "Tá bom, tá bom. Estou pronto. Vamos.",
+    "audio": "audio/ef93599c38105ddc.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Wait, this isn't the right street. Where're we going?",
+    "pt": "Espera, essa não é a rua certa. Pra onde a gente está indo?",
+    "audio": "audio/0bb1f42809b0774c.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "I don't know. I think we're lost.",
+    "pt": "Não sei. Acho que a gente está perdido.",
+    "audio": "audio/4e126967ba6d5a44.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "You're kidding! What's the address?",
+    "pt": "Você está brincando! Qual é o endereço?",
+    "audio": "audio/2d8792d71a588332.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "It's forty-five Maple Street.",
+    "pt": "É Maple Street, número quarenta e cinco.",
+    "audio": "audio/e411caef0750813b.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "There's a gas station over there. Let's ask.",
+    "pt": "Tem um posto ali. Vamos perguntar.",
+    "audio": "audio/8bbd67c17e86252b.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Excuse me, where's Maple Street?",
+    "pt": "Com licença, onde fica a Maple Street?",
+    "audio": "audio/cd92f52d335ed1f7.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "So? What's he saying?",
+    "pt": "E aí? O que ele está dizendo?",
+    "audio": "audio/ec5e765e08765f1e.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "He says it's two blocks from here. We're close!",
+    "pt": "Ele diz que é a duas quadras daqui. A gente está perto!",
+    "audio": "audio/d52467254500d486.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Finally! Look, there's Julia at the door.",
+    "pt": "Finalmente! Olha, a Julia está na porta.",
+    "audio": "audio/3c99ddd9a98c9851.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Happy birthday, Julia! Sorry, we're late.",
+    "pt": "Feliz aniversário, Julia! Desculpa, a gente está atrasado.",
+    "audio": "audio/1df8bcea9736140e.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "It's Paulo's fault. He's terrible with directions!",
+    "pt": "A culpa é do Paulo. Ele é péssimo com caminhos!",
+    "audio": "audio/342808ca849f1c59.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "That's not true! I'm just bad with maps.",
+    "pt": "Isso não é verdade! Eu só sou ruim com mapas.",
+    "audio": "audio/4a5919e900397170.mp3"
+   }
+  ],
+  "vocabulario": [
+   {
+    "en": "You guys're the best!",
+    "pt": "Vocês são os melhores!",
+    "audio": "audio/19fbae91d6de2841.mp3"
+   },
+   {
+    "en": "Y'all're the best!",
+    "pt": "Vocês são os melhores!",
+    "audio": "audio/faaacd86d119aeba.mp3"
+   },
+   {
+    "en": "When're we leaving?",
+    "pt": "Quando nós vamos embora?",
+    "audio": "audio/6c04655cf0dd8318.mp3"
+   },
+   {
+    "en": "Who're you talking to?",
+    "pt": "Com quem você está falando?",
+    "audio": "audio/a0129a7a40d9bfca.mp3"
+   },
+   {
+    "en": "Why're they so quiet?",
+    "pt": "Por que elas/eles estão tão quietas/quietos?",
+    "audio": "audio/ccf6496fbbf97d2f.mp3"
+   },
+   {
+    "en": "Why's he doing that?",
+    "pt": "Por que ele está fazendo isso?",
+    "audio": "audio/e14bb21c3bea2103.mp3"
+   },
+   {
+    "en": "Where's the restroom?",
+    "pt": "Onde é o banheiro?",
+    "audio": "audio/8d1f713e4dc2983f.mp3"
+   },
+   {
     "en": "There's someone at the door.",
     "pt": "Tem alguém na porta.",
     "audio": "audio/09474d9d4fcabea2.mp3"
    },
    {
-    "quem": "Paulo",
-    "en": "Who's there?",
-    "pt": "Quem está aí?",
-    "audio": "audio/b53cb21b0d79f861.mp3"
-   },
-   {
-    "quem": "Ana",
-    "en": "It's Mike. Why's he so quiet? What's wrong?",
-    "pt": "É o Mike. Por que ele está tão quieto? O que está errado?",
-    "audio": "audio/4946adccf6cf8d9c.mp3"
-   },
-   {
-    "quem": "Paulo",
-    "en": "He's upset because Julia's leaving.",
-    "pt": "Ele está chateado porque a Julia está indo embora.",
-    "audio": "audio/e72a6aa156f3b771.mp3"
-   },
-   {
-    "quem": "Ana",
-    "en": "When's she leaving?",
-    "pt": "Quando ela vai embora?",
-    "audio": "audio/baec25ade5cd02b9.mp3"
-   },
-   {
-    "quem": "Paulo",
-    "en": "Tomorrow. I think he's in love!",
-    "pt": "Amanhã. Eu acho que ele está apaixonado!",
-    "audio": "audio/07b85a6e739497b0.mp3"
-   },
-   {
-    "quem": "Ana",
-    "en": "That's why it's hard sometimes.",
-    "pt": "É por isso que às vezes é difícil.",
-    "audio": "audio/21b8452f57dde945.mp3"
-   },
-   {
-    "quem": "Paulo",
-    "en": "Hey, Mike! We're glad you're here.",
-    "pt": "Ei, Mike! A gente está feliz que você está aqui.",
-    "audio": "audio/30d625d09e4d65d8.mp3"
-   },
-   {
-    "quem": "Ana",
-    "en": "Mike, who're you talking to?",
-    "pt": "Mike, com quem você está falando?",
-    "audio": "audio/41770adcf2c7190a.mp3"
-   },
-   {
-    "quem": "Paulo",
-    "en": "It's Julia! She says: you guys're the best!",
-    "pt": "É a Julia! Ela diz: vocês são os melhores!",
-    "audio": "audio/7c0faea5db0dc5a6.mp3"
-   },
-   {
-    "quem": "Ana",
-    "en": "Great! When're we leaving for the party?",
-    "pt": "Ótimo! Quando a gente vai pra festa?",
-    "audio": "audio/e2e9632c8393f4bf.mp3"
-   },
-   {
-    "quem": "Paulo",
-    "en": "Right now! But where's the car key?",
-    "pt": "Agora mesmo! Mas cadê a chave do carro?",
-    "audio": "audio/0971beff6a0d129c.mp3"
-   },
-   {
-    "quem": "Ana",
-    "en": "It's here. Mike, you're driving. You're smarter than I am!",
-    "pt": "Está aqui. Mike, você dirige. Você é mais esperto do que eu!",
-    "audio": "audio/4b0fafc225eff3dc.mp3"
-   },
-   {
-    "quem": "Paulo",
-    "en": "Hmm... I'm sure we're lost.",
-    "pt": "Hmm... Tenho certeza que estamos perdidos.",
-    "audio": "audio/4453ca433825c395.mp3"
-   },
-   {
-    "quem": "Ana",
-    "en": "No, we aren't! Look, there's Julia! She's waving at us.",
-    "pt": "Não estamos! Olha, ali está a Julia! Ela está acenando pra gente.",
-    "audio": "audio/3ebdcf4a76c79dba.mp3"
-   },
-   {
-    "quem": "Paulo",
-    "en": "Julia, y'all're the best! Now, where's the restroom?",
-    "pt": "Julia, vocês são os melhores! Agora, onde é o banheiro?",
-    "audio": "audio/b31c5249daa0ad49.mp3"
-   }
-  ],
-  "vocabulario": [
-   {
-    "en": "Why're they so quiet?",
-    "pt": "Por que elas/eles estão tão quietos?",
-    "audio": "audio/ccf6496fbbf97d2f.mp3"
+    "en": "What's wrong?",
+    "pt": "O que está errado?",
+    "audio": "audio/ff969852a605eadb.mp3"
    },
    {
     "en": "When's your birthday?",
@@ -296,9 +336,39 @@
     "audio": "audio/187ca35c997f5505.mp3"
    },
    {
+    "en": "Who's there?",
+    "pt": "Quem está aí?",
+    "audio": "audio/591642daa8df3511.mp3"
+   },
+   {
     "en": "They're glad you're here.",
     "pt": "Elas/eles estão felizes que você está aqui.",
     "audio": "audio/8b46d85d364f4a5a.mp3"
+   },
+   {
+    "en": "He's upset because she's leaving.",
+    "pt": "Ele está chateado, porque ela está indo embora.",
+    "audio": "audio/4c13cf041eeabe71.mp3"
+   },
+   {
+    "en": "That's why it's hard sometimes.",
+    "pt": "É por isso que é difícil às vezes.",
+    "audio": "audio/21b8452f57dde945.mp3"
+   },
+   {
+    "en": "I think I'm in love.",
+    "pt": "Eu acho que estou apaixonada/apaixonado.",
+    "audio": "audio/de008cb8c128964c.mp3"
+   },
+   {
+    "en": "You're smarter than I am.",
+    "pt": "Você é mais esperta/esperto do que eu.",
+    "audio": "audio/4d4f867110b07483.mp3"
+   },
+   {
+    "en": "I'm sure we're lost.",
+    "pt": "Eu tenho certeza que estamos perdidas/perdidos.",
+    "audio": "audio/deb6b3376110508a.mp3"
    }
   ]
  }
