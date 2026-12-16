@@ -41,5 +41,36 @@
       ["prefer", "preferir"],
       ["TV series", "série de TV"]
     ]
+  },
+  {
+    "id": "aula-02",
+    "titulo": "Aula 2 – Pronunciation Hacks #01 (contrações)",
+    "destaque": "\\b\\w+'(re|s|m)\\b",
+    "vozes": {
+      "Ana": "en-US-AvaNeural",
+      "Paulo": "en-US-AndrewNeural"
+    },
+    "linhas": [
+      ["Ana", "There's someone at the door.", "Tem alguém na porta."],
+      ["Paulo", "Who's there?", "Quem está aí?"],
+      ["Ana", "It's Mike. Why's he so quiet? What's wrong?", "É o Mike. Por que ele está tão quieto? O que está errado?"],
+      ["Paulo", "He's upset because Julia's leaving.", "Ele está chateado porque a Julia está indo embora."],
+      ["Ana", "When's she leaving?", "Quando ela vai embora?"],
+      ["Paulo", "Tomorrow. I think he's in love!", "Amanhã. Eu acho que ele está apaixonado!"],
+      ["Ana", "That's why it's hard sometimes.", "É por isso que às vezes é difícil."],
+      ["Paulo", "Hey, Mike! We're glad you're here.", "Ei, Mike! A gente está feliz que você está aqui."],
+      ["Ana", "Mike, who're you talking to?", "Mike, com quem você está falando?"],
+      ["Paulo", "It's Julia! She says: you guys're the best!", "É a Julia! Ela diz: vocês são os melhores!"]
+    ],
+    "vocabulario": [
+      ["When're we leaving?", "Quando nós vamos embora?"],
+      ["Why're they so quiet?", "Por que elas/eles estão tão quietos?"],
+      ["Where's the restroom?", "Onde é o banheiro?"],
+      ["When's your birthday?", "Quando é o seu aniversário?"],
+      ["They're glad you're here.", "Elas/eles estão felizes que você está aqui."],
+      ["I'm sure we're lost.", "Eu tenho certeza que estamos perdidos."],
+      ["You're smarter than I am.", "Você é mais esperto do que eu."],
+      ["Y'all're the best!", "Vocês são os melhores!"]
+    ]
   }
 ]

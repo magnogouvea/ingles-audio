@@ -128,8 +128,8 @@ footer{padding:24px 0 calc(40px + env(safe-area-inset-bottom));color:var(--soft)
 
 <section class="sec" id="vocSec">
  <div class="wrap">
-  <h2>Vocabulário</h2>
-  <p style="color:var(--soft);margin:-4px 0 12px">Toque numa palavra para ouvir.</p>
+  <h2>Mais da aula</h2>
+  <p style="color:var(--soft);margin:-4px 0 12px">Palavras e frases extras. Toque para ouvir.</p>
   <div class="voc" id="voc"></div>
  </div>
 </section>
@@ -139,7 +139,8 @@ footer{padding:24px 0 calc(40px + env(safe-area-inset-bottom));color:var(--soft)
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const hl=s=>esc(s).replace(/\b(Do|Does|do|does|don't|doesn't)\b/g,"<b>$1</b>");
+const RE0=/\b(Do|Does|do|does|don't|doesn't)\b/g;let RE=RE0;
+const hl=s=>{s=String(s);let o="",k=0;for(const m of s.matchAll(RE)){o+=esc(s.slice(k,m.index))+"<b>"+esc(m[0])+"</b>";k=m.index+m[0].length}return o+esc(s.slice(k))};
 const A=new Audio();A.preload="auto";
 let AULAS=[],L=[],V=[],i=0,rate=1,playing=false,shadow=false,timer=null,onDone=null;
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
@@ -187,6 +188,7 @@ function abrir(k){
  stop();
  const a=AULAS[k];if(!a)return;
  L=a.linhas;V=a.vocabulario||[];i=0;
+ RE=RE0;if(a.destaque){try{RE=new RegExp(a.destaque,"g")}catch(e){}}
  store.set("aula",a.id);
  $("list").innerHTML=L.map((l,j)=>`<div class="ln" data-i="${j}" tabindex="0"><span class="n">${esc(l.quem)}</span><span class="en">${hl(l.en)}</span><span class="tr">${esc(l.pt)}</span></div>`).join("");
  $("voc").innerHTML=V.map((v,j)=>`<button data-v="${j}"><b>▶ ${esc(v.en)}</b><span>${esc(v.pt)}</span></button>`).join("");

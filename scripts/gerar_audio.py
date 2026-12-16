@@ -63,7 +63,7 @@ async def main() -> None:
         voc = []
         for en, pt in aula.get("vocabulario", []):
             voc.append({"en": en, "pt": pt, "audio": await audio_para(VOZ_VOCAB, en)})
-        saida.append({"id": aula["id"], "titulo": aula["titulo"], "linhas": linhas, "vocabulario": voc})
+        saida.append({"id": aula["id"], "titulo": aula["titulo"], "destaque": aula.get("destaque"), "linhas": linhas, "vocabulario": voc})
 
     (RAIZ / "data.json").write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Pronto: {len(saida)} aula(s), {novos} áudio(s) novo(s).")
