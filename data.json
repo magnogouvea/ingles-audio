@@ -2,6 +2,7 @@
  {
   "id": "aula-01",
   "titulo": "Aula 1 – Movie night (Do questions)",
+  "destaque": null,
   "linhas": [
    {
     "quem": "Ana",
@@ -178,6 +179,115 @@
     "en": "TV series",
     "pt": "série de TV",
     "audio": "audio/3e6c4d93f90bfd93.mp3"
+   }
+  ]
+ },
+ {
+  "id": "aula-02",
+  "titulo": "Aula 2 – Pronunciation Hacks #01 (contrações)",
+  "destaque": "\\b\\w+'(re|s|m)\\b",
+  "linhas": [
+   {
+    "quem": "Ana",
+    "en": "There's someone at the door.",
+    "pt": "Tem alguém na porta.",
+    "audio": "audio/09474d9d4fcabea2.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Who's there?",
+    "pt": "Quem está aí?",
+    "audio": "audio/b53cb21b0d79f861.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "It's Mike. Why's he so quiet? What's wrong?",
+    "pt": "É o Mike. Por que ele está tão quieto? O que está errado?",
+    "audio": "audio/4946adccf6cf8d9c.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "He's upset because Julia's leaving.",
+    "pt": "Ele está chateado porque a Julia está indo embora.",
+    "audio": "audio/e72a6aa156f3b771.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "When's she leaving?",
+    "pt": "Quando ela vai embora?",
+    "audio": "audio/baec25ade5cd02b9.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Tomorrow. I think he's in love!",
+    "pt": "Amanhã. Eu acho que ele está apaixonado!",
+    "audio": "audio/07b85a6e739497b0.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "That's why it's hard sometimes.",
+    "pt": "É por isso que às vezes é difícil.",
+    "audio": "audio/21b8452f57dde945.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "Hey, Mike! We're glad you're here.",
+    "pt": "Ei, Mike! A gente está feliz que você está aqui.",
+    "audio": "audio/30d625d09e4d65d8.mp3"
+   },
+   {
+    "quem": "Ana",
+    "en": "Mike, who're you talking to?",
+    "pt": "Mike, com quem você está falando?",
+    "audio": "audio/41770adcf2c7190a.mp3"
+   },
+   {
+    "quem": "Paulo",
+    "en": "It's Julia! She says: you guys're the best!",
+    "pt": "É a Julia! Ela diz: vocês são os melhores!",
+    "audio": "audio/7c0faea5db0dc5a6.mp3"
+   }
+  ],
+  "vocabulario": [
+   {
+    "en": "When're we leaving?",
+    "pt": "Quando nós vamos embora?",
+    "audio": "audio/6c04655cf0dd8318.mp3"
+   },
+   {
+    "en": "Why're they so quiet?",
+    "pt": "Por que elas/eles estão tão quietos?",
+    "audio": "audio/ccf6496fbbf97d2f.mp3"
+   },
+   {
+    "en": "Where's the restroom?",
+    "pt": "Onde é o banheiro?",
+    "audio": "audio/8d1f713e4dc2983f.mp3"
+   },
+   {
+    "en": "When's your birthday?",
+    "pt": "Quando é o seu aniversário?",
+    "audio": "audio/187ca35c997f5505.mp3"
+   },
+   {
+    "en": "They're glad you're here.",
+    "pt": "Elas/eles estão felizes que você está aqui.",
+    "audio": "audio/8b46d85d364f4a5a.mp3"
+   },
+   {
+    "en": "I'm sure we're lost.",
+    "pt": "Eu tenho certeza que estamos perdidos.",
+    "audio": "audio/deb6b3376110508a.mp3"
+   },
+   {
+    "en": "You're smarter than I am.",
+    "pt": "Você é mais esperto do que eu.",
+    "audio": "audio/4d4f867110b07483.mp3"
+   },
+   {
+    "en": "Y'all're the best!",
+    "pt": "Vocês são os melhores!",
+    "audio": "audio/faaacd86d119aeba.mp3"
    }
   ]
  }
