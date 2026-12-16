@@ -60,17 +60,18 @@
       ["Ana", "That's why it's hard sometimes.", "É por isso que às vezes é difícil."],
       ["Paulo", "Hey, Mike! We're glad you're here.", "Ei, Mike! A gente está feliz que você está aqui."],
       ["Ana", "Mike, who're you talking to?", "Mike, com quem você está falando?"],
-      ["Paulo", "It's Julia! She says: you guys're the best!", "É a Julia! Ela diz: vocês são os melhores!"]
+      ["Paulo", "It's Julia! She says: you guys're the best!", "É a Julia! Ela diz: vocês são os melhores!"],
+      ["Ana", "Great! When're we leaving for the party?", "Ótimo! Quando a gente vai pra festa?"],
+      ["Paulo", "Right now! But where's the car key?", "Agora mesmo! Mas cadê a chave do carro?"],
+      ["Ana", "It's here. Mike, you're driving. You're smarter than I am!", "Está aqui. Mike, você dirige. Você é mais esperto do que eu!"],
+      ["Paulo", "Hmm... I'm sure we're lost.", "Hmm... Tenho certeza que estamos perdidos."],
+      ["Ana", "No, we aren't! Look, there's Julia! She's waving at us.", "Não estamos! Olha, ali está a Julia! Ela está acenando pra gente."],
+      ["Paulo", "Julia, y'all're the best! Now, where's the restroom?", "Julia, vocês são os melhores! Agora, onde é o banheiro?"]
     ],
     "vocabulario": [
-      ["When're we leaving?", "Quando nós vamos embora?"],
       ["Why're they so quiet?", "Por que elas/eles estão tão quietos?"],
-      ["Where's the restroom?", "Onde é o banheiro?"],
       ["When's your birthday?", "Quando é o seu aniversário?"],
-      ["They're glad you're here.", "Elas/eles estão felizes que você está aqui."],
-      ["I'm sure we're lost.", "Eu tenho certeza que estamos perdidos."],
-      ["You're smarter than I am.", "Você é mais esperto do que eu."],
-      ["Y'all're the best!", "Vocês são os melhores!"]
+      ["They're glad you're here.", "Elas/eles estão felizes que você está aqui."]
     ]
   }
 ]
