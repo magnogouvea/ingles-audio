@@ -68,24 +68,6 @@
       ["Ana", "It's Paulo's fault. He's terrible with directions!", "A culpa é do Paulo. Ele é péssimo com caminhos!"],
       ["Paulo", "That's not true! I'm just bad with maps.", "Isso não é verdade! Eu só sou ruim com mapas."]
     ],
-    "vocabulario": [
-      ["You guys're the best!", "Vocês são os melhores!"],
-      ["Y'all're the best!", "Vocês são os melhores!"],
-      ["When're we leaving?", "Quando nós vamos embora?"],
-      ["Who're you talking to?", "Com quem você está falando?"],
-      ["Why're they so quiet?", "Por que elas/eles estão tão quietas/quietos?"],
-      ["Why's he doing that?", "Por que ele está fazendo isso?"],
-      ["Where's the restroom?", "Onde é o banheiro?"],
-      ["There's someone at the door.", "Tem alguém na porta."],
-      ["What's wrong?", "O que está errado?"],
-      ["When's your birthday?", "Quando é o seu aniversário?"],
-      ["Who's there?", "Quem está aí?"],
-      ["They're glad you're here.", "Elas/eles estão felizes que você está aqui."],
-      ["He's upset because she's leaving.", "Ele está chateado, porque ela está indo embora."],
-      ["That's why it's hard sometimes.", "É por isso que é difícil às vezes."],
-      ["I think I'm in love.", "Eu acho que estou apaixonada/apaixonado."],
-      ["You're smarter than I am.", "Você é mais esperta/esperto do que eu."],
-      ["I'm sure we're lost.", "Eu tenho certeza que estamos perdidas/perdidos."]
-    ]
+    "vocabulario": []
   }
 ]
