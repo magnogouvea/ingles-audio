@@ -47,26 +47,26 @@
     "titulo": "Aula 2 – Pronunciation Hacks #01 (contrações)",
     "destaque": "\\b\\w+'(re|s|m)\\b",
     "vozes": {
-      "Ana": "en-US-AvaNeural",
-      "Paulo": "en-US-AndrewNeural"
+      "Emma": "en-US-EmmaNeural",
+      "Lucas": "en-US-BrianNeural"
     },
     "linhas": [
-      ["Ana", "Paulo, where's the car key? We're late!", "Paulo, cadê a chave do carro? A gente está atrasado!"],
-      ["Paulo", "It's on the table. Relax, the party's at eight.", "Está na mesa. Relaxa, a festa é às oito."],
-      ["Ana", "It's already seven thirty! And Julia's house is far.", "Já são sete e meia! E a casa da Julia é longe."],
-      ["Paulo", "Okay, okay. I'm ready. Let's go.", "Tá bom, tá bom. Estou pronto. Vamos."],
-      ["Ana", "Wait, this isn't the right street. Where're we going?", "Espera, essa não é a rua certa. Pra onde a gente está indo?"],
-      ["Paulo", "I don't know. I think we're lost.", "Não sei. Acho que a gente está perdido."],
-      ["Ana", "You're kidding! What's the address?", "Você está brincando! Qual é o endereço?"],
-      ["Paulo", "It's forty-five Maple Street.", "É Maple Street, número quarenta e cinco."],
-      ["Ana", "There's a gas station over there. Let's ask.", "Tem um posto ali. Vamos perguntar."],
-      ["Paulo", "Excuse me, where's Maple Street?", "Com licença, onde fica a Maple Street?"],
-      ["Ana", "So? What's he saying?", "E aí? O que ele está dizendo?"],
-      ["Paulo", "He says it's two blocks from here. We're close!", "Ele diz que é a duas quadras daqui. A gente está perto!"],
-      ["Ana", "Finally! Look, there's Julia at the door.", "Finalmente! Olha, a Julia está na porta."],
-      ["Paulo", "Happy birthday, Julia! Sorry, we're late.", "Feliz aniversário, Julia! Desculpa, a gente está atrasado."],
-      ["Ana", "It's Paulo's fault. He's terrible with directions!", "A culpa é do Paulo. Ele é péssimo com caminhos!"],
-      ["Paulo", "That's not true! I'm just bad with maps.", "Isso não é verdade! Eu só sou ruim com mapas."]
+      ["Emma", "Lucas, where's the car key? We're late!", "Lucas, cadê a chave do carro? A gente está atrasado!"],
+      ["Lucas", "It's on the table. Relax, the party's at eight.", "Está na mesa. Relaxa, a festa é às oito."],
+      ["Emma", "It's already seven thirty! And Julia's house is far.", "Já são sete e meia! E a casa da Julia é longe."],
+      ["Lucas", "Okay, okay. I'm ready. Let's go.", "Tá bom, tá bom. Estou pronto. Vamos."],
+      ["Emma", "Wait, this isn't the right street. Where're we going?", "Espera, essa não é a rua certa. Pra onde a gente está indo?"],
+      ["Lucas", "I don't know. I think we're lost.", "Não sei. Acho que a gente está perdido."],
+      ["Emma", "You're kidding! What's the address?", "Você está brincando! Qual é o endereço?"],
+      ["Lucas", "It's forty-five Maple Street.", "É Maple Street, número quarenta e cinco."],
+      ["Emma", "There's a gas station over there. Let's ask.", "Tem um posto ali. Vamos perguntar."],
+      ["Lucas", "Excuse me, where's Maple Street?", "Com licença, onde fica a Maple Street?"],
+      ["Emma", "So? What's he saying?", "E aí? O que ele está dizendo?"],
+      ["Lucas", "He says it's two blocks from here. We're close!", "Ele diz que é a duas quadras daqui. A gente está perto!"],
+      ["Emma", "Finally! Look, there's Julia at the door.", "Finalmente! Olha, a Julia está na porta."],
+      ["Lucas", "Happy birthday, Julia! Sorry, we're late.", "Feliz aniversário, Julia! Desculpa, a gente está atrasado."],
+      ["Emma", "It's Lucas's fault. He's terrible with directions!", "A culpa é do Lucas. Ele é péssimo com caminhos!"],
+      ["Lucas", "That's not true! I'm just bad with maps.", "Isso não é verdade! Eu só sou ruim com mapas."]
     ],
     "vocabulario": []
   }
