@@ -188,100 +188,100 @@
   "destaque": "\\b\\w+'(re|s|m)\\b",
   "linhas": [
    {
-    "quem": "Ana",
-    "en": "Paulo, where's the car key? We're late!",
-    "pt": "Paulo, cadê a chave do carro? A gente está atrasado!",
-    "audio": "audio/ca4e9bf8475f4f95.mp3"
+    "quem": "Emma",
+    "en": "Lucas, where's the car key? We're late!",
+    "pt": "Lucas, cadê a chave do carro? A gente está atrasado!",
+    "audio": "audio/62b5ee372e4cd7da.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "It's on the table. Relax, the party's at eight.",
     "pt": "Está na mesa. Relaxa, a festa é às oito.",
-    "audio": "audio/abd56652da899341.mp3"
+    "audio": "audio/8e81f88fbc19b4b9.mp3"
    },
    {
-    "quem": "Ana",
+    "quem": "Emma",
     "en": "It's already seven thirty! And Julia's house is far.",
     "pt": "Já são sete e meia! E a casa da Julia é longe.",
-    "audio": "audio/5aa91854c4bf2e3c.mp3"
+    "audio": "audio/2883426ed718d695.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "Okay, okay. I'm ready. Let's go.",
     "pt": "Tá bom, tá bom. Estou pronto. Vamos.",
-    "audio": "audio/ef93599c38105ddc.mp3"
+    "audio": "audio/b2f5a594970fd1d0.mp3"
    },
    {
-    "quem": "Ana",
+    "quem": "Emma",
     "en": "Wait, this isn't the right street. Where're we going?",
     "pt": "Espera, essa não é a rua certa. Pra onde a gente está indo?",
-    "audio": "audio/0bb1f42809b0774c.mp3"
+    "audio": "audio/e2422d69e5fcac10.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "I don't know. I think we're lost.",
     "pt": "Não sei. Acho que a gente está perdido.",
-    "audio": "audio/4e126967ba6d5a44.mp3"
+    "audio": "audio/cf8ab69f047043a5.mp3"
    },
    {
-    "quem": "Ana",
+    "quem": "Emma",
     "en": "You're kidding! What's the address?",
     "pt": "Você está brincando! Qual é o endereço?",
-    "audio": "audio/2d8792d71a588332.mp3"
+    "audio": "audio/8b3cfffbb70682f5.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "It's forty-five Maple Street.",
     "pt": "É Maple Street, número quarenta e cinco.",
-    "audio": "audio/e411caef0750813b.mp3"
+    "audio": "audio/b7dc7ba82f47a0fa.mp3"
    },
    {
-    "quem": "Ana",
+    "quem": "Emma",
     "en": "There's a gas station over there. Let's ask.",
     "pt": "Tem um posto ali. Vamos perguntar.",
-    "audio": "audio/8bbd67c17e86252b.mp3"
+    "audio": "audio/6347b6eac47ab52a.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "Excuse me, where's Maple Street?",
     "pt": "Com licença, onde fica a Maple Street?",
-    "audio": "audio/cd92f52d335ed1f7.mp3"
+    "audio": "audio/fb411c8ac4cc48ea.mp3"
    },
    {
-    "quem": "Ana",
+    "quem": "Emma",
     "en": "So? What's he saying?",
     "pt": "E aí? O que ele está dizendo?",
-    "audio": "audio/ec5e765e08765f1e.mp3"
+    "audio": "audio/36f6c9e36376bf5d.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "He says it's two blocks from here. We're close!",
     "pt": "Ele diz que é a duas quadras daqui. A gente está perto!",
-    "audio": "audio/d52467254500d486.mp3"
+    "audio": "audio/c5c6642c029029c9.mp3"
    },
    {
-    "quem": "Ana",
+    "quem": "Emma",
     "en": "Finally! Look, there's Julia at the door.",
     "pt": "Finalmente! Olha, a Julia está na porta.",
-    "audio": "audio/3c99ddd9a98c9851.mp3"
+    "audio": "audio/4534556e67832d61.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "Happy birthday, Julia! Sorry, we're late.",
     "pt": "Feliz aniversário, Julia! Desculpa, a gente está atrasado.",
-    "audio": "audio/1df8bcea9736140e.mp3"
+    "audio": "audio/ca1097738c6355f5.mp3"
    },
    {
-    "quem": "Ana",
-    "en": "It's Paulo's fault. He's terrible with directions!",
-    "pt": "A culpa é do Paulo. Ele é péssimo com caminhos!",
-    "audio": "audio/342808ca849f1c59.mp3"
+    "quem": "Emma",
+    "en": "It's Lucas's fault. He's terrible with directions!",
+    "pt": "A culpa é do Lucas. Ele é péssimo com caminhos!",
+    "audio": "audio/61c196879618782e.mp3"
    },
    {
-    "quem": "Paulo",
+    "quem": "Lucas",
     "en": "That's not true! I'm just bad with maps.",
     "pt": "Isso não é verdade! Eu só sou ruim com mapas.",
-    "audio": "audio/4a5919e900397170.mp3"
+    "audio": "audio/3f5cebb949c43e61.mp3"
    }
   ],
   "vocabulario": []
