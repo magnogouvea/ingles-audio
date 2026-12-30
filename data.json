@@ -285,5 +285,109 @@
    }
   ],
   "vocabulario": []
+ },
+ {
+  "id": "aula-03",
+  "titulo": "Aula 3 – Professions and family (Fluency, aula 48)",
+  "destaque": "\\b(I'm an?|lawyer|teacher|siblings|brothers?|sisters?|sons?|daughter|kids|mom|dad|studies|study|family)\\b",
+  "linhas": [
+   {
+    "quem": "Sarah",
+    "en": "Hi! I'm Sarah, Emma's sister. Nice to meet you.",
+    "pt": "Oi! Eu sou a Sarah, irmã da Emma. Prazer em te conhecer.",
+    "audio": "audio/6598621f03bc6455.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "Nice to meet you, Sarah. I'm Mike. I work with Emma.",
+    "pt": "Prazer, Sarah. Eu sou o Mike. Eu trabalho com a Emma.",
+    "audio": "audio/c960dabd26c01be5.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "Oh, so you're a lawyer too?",
+    "pt": "Ah, então você também é advogado?",
+    "audio": "audio/abde027ff55e9d2c.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "Yes, I'm a lawyer. What do you do?",
+    "pt": "Sim, eu sou advogado. E o que você faz?",
+    "audio": "audio/37c50153e769c6d1.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "I'm a teacher. I teach math to kids.",
+    "pt": "Eu sou professora. Eu ensino matemática para crianças.",
+    "audio": "audio/6ba1319f4f8b7efc.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "Cool! Do you have kids?",
+    "pt": "Legal! Você tem filhos?",
+    "audio": "audio/cc5251173a9f4b1c.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "Yes, I have three kids. Two sons and one daughter.",
+    "pt": "Sim, eu tenho três filhos. Dois meninos e uma menina.",
+    "audio": "audio/6081ef39fecf7884.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "Three kids? That's a big family!",
+    "pt": "Três filhos? Que família grande!",
+    "audio": "audio/baeeeef74a882f08.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "Ha! I have five siblings: two brothers and three sisters.",
+    "pt": "Rá! Eu tenho cinco irmãos: dois irmãos e três irmãs.",
+    "audio": "audio/d50513acd0825fc5.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "Five? Wow! I only have one sister. She studies architecture.",
+    "pt": "Cinco? Uau! Eu só tenho uma irmã. Ela estuda arquitetura.",
+    "audio": "audio/4a52d8de5c9e8979.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "Nice! Does she live with you?",
+    "pt": "Legal! Ela mora com você?",
+    "audio": "audio/dd26e06bba444464.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "No, she lives with my mom and dad.",
+    "pt": "Não, ela mora com a minha mãe e o meu pai.",
+    "audio": "audio/f4f498dfe4ece4f4.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "And what do you like to do, Mike?",
+    "pt": "E o que você gosta de fazer, Mike?",
+    "audio": "audio/e8e0072a7e50cf46.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "I like to study languages. I'm learning Portuguese!",
+    "pt": "Eu gosto de estudar idiomas. Estou aprendendo português!",
+    "audio": "audio/d14953dfb18c1c80.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "Really? That's great! Is it hard?",
+    "pt": "Sério? Que ótimo! É difícil?",
+    "audio": "audio/5e4326c01af9c720.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "A little. But I'm enjoying it a lot!",
+    "pt": "Um pouco. Mas estou gostando muito!",
+    "audio": "audio/afdf45cadd37123c.mp3"
+   }
+  ],
+  "vocabulario": []
  }
 ]
