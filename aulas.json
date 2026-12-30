@@ -69,5 +69,33 @@
       ["Lucas", "That's not true! I'm just bad with maps.", "Isso não é verdade! Eu só sou ruim com mapas."]
     ],
     "vocabulario": []
+  },
+  {
+    "id": "aula-03",
+    "titulo": "Aula 3 – Professions and family (Fluency, aula 48)",
+    "destaque": "\\b(I'm an?|lawyer|teacher|siblings|brothers?|sisters?|sons?|daughter|kids|mom|dad|studies|study|family)\\b",
+    "vozes": {
+      "Sarah": "en-US-JennyNeural",
+      "Mike": "en-US-GuyNeural"
+    },
+    "linhas": [
+      ["Sarah", "Hi! I'm Sarah, Emma's sister. Nice to meet you.", "Oi! Eu sou a Sarah, irmã da Emma. Prazer em te conhecer."],
+      ["Mike", "Nice to meet you, Sarah. I'm Mike. I work with Emma.", "Prazer, Sarah. Eu sou o Mike. Eu trabalho com a Emma."],
+      ["Sarah", "Oh, so you're a lawyer too?", "Ah, então você também é advogado?"],
+      ["Mike", "Yes, I'm a lawyer. What do you do?", "Sim, eu sou advogado. E o que você faz?"],
+      ["Sarah", "I'm a teacher. I teach math to kids.", "Eu sou professora. Eu ensino matemática para crianças."],
+      ["Mike", "Cool! Do you have kids?", "Legal! Você tem filhos?"],
+      ["Sarah", "Yes, I have three kids. Two sons and one daughter.", "Sim, eu tenho três filhos. Dois meninos e uma menina."],
+      ["Mike", "Three kids? That's a big family!", "Três filhos? Que família grande!"],
+      ["Sarah", "Ha! I have five siblings: two brothers and three sisters.", "Rá! Eu tenho cinco irmãos: dois irmãos e três irmãs."],
+      ["Mike", "Five? Wow! I only have one sister. She studies architecture.", "Cinco? Uau! Eu só tenho uma irmã. Ela estuda arquitetura."],
+      ["Sarah", "Nice! Does she live with you?", "Legal! Ela mora com você?"],
+      ["Mike", "No, she lives with my mom and dad.", "Não, ela mora com a minha mãe e o meu pai."],
+      ["Sarah", "And what do you like to do, Mike?", "E o que você gosta de fazer, Mike?"],
+      ["Mike", "I like to study languages. I'm learning Portuguese!", "Eu gosto de estudar idiomas. Estou aprendendo português!"],
+      ["Sarah", "Really? That's great! Is it hard?", "Sério? Que ótimo! É difícil?"],
+      ["Mike", "A little. But I'm enjoying it a lot!", "Um pouco. Mas estou gostando muito!"]
+    ],
+    "vocabulario": []
   }
 ]
