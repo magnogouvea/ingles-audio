@@ -299,21 +299,45 @@
    },
    {
     "quem": "Mike",
-    "en": "Nice to meet you! I'm Mike. I'm a lawyer. What do you do?",
-    "pt": "Prazer! Eu sou o Mike. Eu sou advogado. E o que você faz?",
-    "audio": "audio/ee1ac9b3e2472d6d.mp3"
+    "en": "Nice to meet you, Sarah. I'm Mike. I work with Emma.",
+    "pt": "Prazer, Sarah. Eu sou o Mike. Eu trabalho com a Emma.",
+    "audio": "audio/c960dabd26c01be5.mp3"
    },
    {
     "quem": "Sarah",
-    "en": "I'm a teacher. And I have three kids: two sons and one daughter.",
-    "pt": "Eu sou professora. E tenho três filhos: dois meninos e uma menina.",
-    "audio": "audio/7bb9c99a4deb893d.mp3"
+    "en": "Oh, so you're a lawyer too?",
+    "pt": "Ah, então você também é advogado?",
+    "audio": "audio/abde027ff55e9d2c.mp3"
    },
    {
     "quem": "Mike",
-    "en": "Wow! That's a big family!",
-    "pt": "Uau! Que família grande!",
-    "audio": "audio/a1471dc9f7a9fb00.mp3"
+    "en": "Yes, I'm a lawyer. What do you do?",
+    "pt": "Sim, eu sou advogado. E o que você faz?",
+    "audio": "audio/37c50153e769c6d1.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "I'm a teacher. I teach math to kids.",
+    "pt": "Eu sou professora. Eu ensino matemática para crianças.",
+    "audio": "audio/6ba1319f4f8b7efc.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "Cool! Do you have kids?",
+    "pt": "Legal! Você tem filhos?",
+    "audio": "audio/cc5251173a9f4b1c.mp3"
+   },
+   {
+    "quem": "Sarah",
+    "en": "Yes, I have three kids. Two sons and one daughter.",
+    "pt": "Sim, eu tenho três filhos. Dois meninos e uma menina.",
+    "audio": "audio/6081ef39fecf7884.mp3"
+   },
+   {
+    "quem": "Mike",
+    "en": "Three kids? That's a big family!",
+    "pt": "Três filhos? Que família grande!",
+    "audio": "audio/baeeeef74a882f08.mp3"
    },
    {
     "quem": "Sarah",
@@ -323,9 +347,9 @@
    },
    {
     "quem": "Mike",
-    "en": "Five? I only have one sister. She studies architecture.",
-    "pt": "Cinco? Eu só tenho uma irmã. Ela estuda arquitetura.",
-    "audio": "audio/ddb711f60a2928b9.mp3"
+    "en": "Five? Wow! I only have one sister. She studies architecture.",
+    "pt": "Cinco? Uau! Eu só tenho uma irmã. Ela estuda arquitetura.",
+    "audio": "audio/4a52d8de5c9e8979.mp3"
    },
    {
     "quem": "Sarah",
@@ -341,9 +365,9 @@
    },
    {
     "quem": "Sarah",
-    "en": "And what do you like to do?",
-    "pt": "E o que você gosta de fazer?",
-    "audio": "audio/2c45f82a65135863.mp3"
+    "en": "And what do you like to do, Mike?",
+    "pt": "E o que você gosta de fazer, Mike?",
+    "audio": "audio/e8e0072a7e50cf46.mp3"
    },
    {
     "quem": "Mike",
@@ -353,9 +377,9 @@
    },
    {
     "quem": "Sarah",
-    "en": "Really? Is it hard?",
-    "pt": "Sério? É difícil?",
-    "audio": "audio/b3b22b3778f6f8c0.mp3"
+    "en": "Really? That's great! Is it hard?",
+    "pt": "Sério? Que ótimo! É difícil?",
+    "audio": "audio/5e4326c01af9c720.mp3"
    },
    {
     "quem": "Mike",
